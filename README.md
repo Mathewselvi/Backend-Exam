@@ -75,6 +75,15 @@ npm start
 | PUT | /profile/:id | Yes | Update profile (form-data, image optional) |
 | DELETE | /profile/:id | Yes | Delete profile |
 
+## Testing with Postman
+
+A Postman collection is included in the repo: `Profile-API.postman_collection.json`
+
+1. Open Postman, click **Import** and select the file
+2. Run **Register**, then **Login** (token is saved automatically)
+3. In **Create Profile**, go to Body and choose an image for `profileImage`, then send (profile id is saved automatically)
+4. Now run Get All Profiles, Get Profile, Update Profile and Delete Profile
+
 For protected routes add the token in header:
 
 ```
