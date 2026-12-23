@@ -16,6 +16,9 @@ server.use(cors())
 //parse json to js content
 server.use(express.json())
 
+//serve uploaded images from uploads folder
+server.use('/uploads',express.static('./uploads'))
+
 //default route
 server.get('/',(req,res)=>{
     res.status(200).send(`<h1>Profile API server started and waiting for client request</h1>`)
